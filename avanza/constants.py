@@ -120,7 +120,7 @@ class Route(enum.Enum):
     ACCOUNT_PERFORMANCE_CHART_PATH = (
         "/_api/account-performance/overview/chart/accounts/timeperiod"
     )
-    ANALYSIS_PATH = "/_api/market-guide/stock/{}/analysis"
+    ANALYSIS_PATH = "/_api/market-stock-analysis/analysis/{}"
     AUTHENTICATION_PATH = "/_api/authentication/sessions/usercredentials"
     CATEGORIZED_ACCOUNTS = "/_api/account-overview/overview/categorizedAccounts"
     CHARTDATA_PATH = "/_api/price-chart/stock/{}"
@@ -129,7 +129,7 @@ class Route(enum.Enum):
     DEALS_PATH = "/_api/trading/rest/deals"
     ETF_DETAILS_PATH = "/_api/market-etf/{}/details"
     ORDERS_PATH = "/_api/trading/rest/orders"
-    FORUM_PATH = "/_api/market-guide/forum/{}"
+    FORUM_PATH = "/_api/stock-guide/forum/{}/posts"
     FUND_PATH = "/_api/fund-guide/guide/{}"
     INSIDER_TRANSACTIONS_PATH = "/_api/market-insider-transactions/transactions/{}"
     INSIGHTS_PATH = "/_api/insights-development/insights"
